@@ -21,9 +21,16 @@ body{
    padding: var(--espace-1) var(--espace-2);
    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
+.menu{
+   border-radius: var(--arrondi-carte);
+   border: 3px solid var(--couleur-bord);
+   padding: var(--espace-section);
+   background-color: wheat;
+}
 header nav{
    display: flex;
    justify-content: space-between;
+   background-color: var(--arrondi-carte);
 }
 nav{
    display: flex;
@@ -34,6 +41,7 @@ nav{
 .img{
    display: block;
    max-width: 100%;
+   max-height: 50%;
    height: auto;
    border-radius: var(--arrondi-carte);
 }
@@ -56,6 +64,9 @@ h1, h2{
    border: 3px solid var(--couleur-bord);
    padding: var(--espace-section);
 }
+.section :hover{
+   
+}
 a{
    text-decoration: underline;
    text-decoration-color: var(--couleur-titre);
@@ -68,8 +79,8 @@ button:focus-visible{
    outline-offset: 2px;
 }
 nav a{
-    display: inline-block;
-    margin-right: var(--espace-3);
+   display: inline-block;
+   margin-right: var(--espace-3);
 }
 form{
    display: flex;
@@ -81,22 +92,22 @@ form p{
    justify-content: center;
 }
 label{
-    display: block;
-    margin-bottom: var(--espace-1);
-    font-weight: bold;
+   display: block;
+   margin-bottom: var(--espace-1);
+   font-weight: bold;
 }
 input, select, button, textarea{
-    width: 100%;
-    margin-bottom: var(--espace-3);
-    font: inherit;
-    border: 1px solid var(--couleur-texte);
+   width: 100%;
+   margin-bottom: var(--espace-3);
+   font: inherit;
+   border: 1px solid var(--couleur-texte);
 }
 .boutton{
-    border-radius: var(--arrondi-carte);
-    padding: var(--espace-2) var(--espace-4);
-    font-weight: bold;
-    background: var(--couleur-titre);
-    border: 0;
+   border-radius: var(--arrondi-carte);
+   padding: var(--espace-2) var(--espace-4);
+   font-weight: bold;
+   background: var(--couleur-titre);
+   border: 0;
 }
 
 
