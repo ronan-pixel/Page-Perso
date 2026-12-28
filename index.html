@@ -47,7 +47,7 @@
       <p>Pour me contacter</p>
       <a class="liens" href="https://github.com/ronan-pixel">vers ma page GitHub</a>
     </section>
-    <form>
+    <form id="formulaire">
       <fieldset>
       <label for="Votre_nom">Votre nom:
         <input required type="text" id="Votre_nom" name="Votre_nom" placeholder="Votre nom">
@@ -58,12 +58,13 @@
       </label>
         
       <label for="nom">votre question:
-        <textarea name="Votre question" id="Votre question" placeholder="Votre question"></textarea>
+        <textarea name="Votre question" id="Votre_question" placeholder="Votre question"></textarea>
       </label>
         
       <button class="boutton" type="submit">Envoyer</button>
       <p>formulaire non fonctionnel (démo)</p>
         </fieldset>
+        <p id="erreur" class="erreur"></p>
     </form>
     
   </main>
@@ -72,5 +73,6 @@
       <a class="liens" href="https://github.com/ronan-pixel">vers ma page GitHub</a>
     </nav>
   </footer>
+  <script src="app.js"></script>
 </body>
 </html>

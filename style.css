@@ -111,8 +111,12 @@ input, select, button, textarea{
    font-weight: bold;
    background: var(--couleur-titre);
    border: 0;
+   cursor: pointer;
 }
 
+.erreur{
+   color: green;
+}
 
 @media(min-width: 48rem){
    nav{
