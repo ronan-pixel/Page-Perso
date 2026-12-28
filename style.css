@@ -64,8 +64,11 @@ h1, h2{
    border: 3px solid var(--couleur-bord);
    padding: var(--espace-section);
 }
-.section :hover{
-   
+.sections :hover{
+   opacity: 0.5;
+}
+.liens{
+   color: var(--couleur-titre);
 }
 a{
    text-decoration: underline;
