@@ -3,4 +3,6 @@ export function checkFirstName(text) {
   const firstName = text.trim()
   if(firstName === ``){
     return `veuillez écrire votre prénom.`
-  }}
+  }
+  
+}
